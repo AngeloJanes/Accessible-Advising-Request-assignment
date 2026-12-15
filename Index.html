@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+
+
+<head>
+  <meta charset="utf-8">
+</head>
+
+
+<body>
+  <h1>Advising request</h1>
+
+  <div id="error-summary" role="alert" tabindex="-1" hidden>
+    <h2>Error</h2>
+    <ul id="error-summary-list"></ul>
+  </div>
+
+  <form id="form" novalidate>
+    <fieldset>
+      <legend>Your details</legend>
+
+      <p>
+        <label for="Id">Student ID</label>
+      </p>
+      <p id="IdError"></p>
+      <p>
+        <input id="Id" name="Id" type="text" aria-describedby="IdError">
+      </p>
+
+      <p>
+        <label for="email">Email</label>
+      </p>
+      <p id="emailError"></p>
+      <p>
+        <input id="email" name="email" type="email" aria-describedby="emailError">
+      </p>
+    </fieldset>
+
+    <fieldset aria-describedby="meetingTypeError">
+      <legend>Meeting Type</legend>
+      <p id="meetingTypeError"></p>
+      <label><input id="meetingType" name="meetingType" type="radio" value="in-person"> Meeting</label>
+      <label><input name="meetingType" type="radio" value="video"> Call</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Meeting dates</legend>
+
+      <p>
+        <label for="Date">Date</label>
+      </p>
+      <p id="DateError"></p>
+      <p>
+        <input id="Date" name="Date" type="date" aria-describedby="DateError">
+      </p>
+
+      <p>
+        <label for="alternateDate">Alternate date (optional)</label>
+      </p>
+      <p id="alternateDateError"></p>
+      <p>
+        <input id="alternateDate" name="alternateDate" type="date" aria-describedby="alternateDateError">
+      </p>
+    </fieldset>
+
+    <p><button type="submit">Submit</button></p>
+  </form>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
